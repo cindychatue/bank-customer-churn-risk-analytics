@@ -1,0 +1,23 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.778,
+    "precision": 0.631,
+    "recall": 0.269,
+    "f1": 0.378,
+    "roc_auc": 0.75,
+    "cv_roc_auc_mean": 0.751
+  },
+  "random_forest": {
+    "accuracy": 0.761,
+    "precision": 0.546,
+    "recall": 0.267,
+    "f1": 0.358,
+    "roc_auc": 0.702,
+    "cv_roc_auc_mean": 0.712
+  },
+  "verification_fuite_donnees": {
+    "roc_auc_sans_transactions": 0.751,
+    "roc_auc_avec_transactions": 0.994,
+    "ecart": 0.242
+  }
+}
